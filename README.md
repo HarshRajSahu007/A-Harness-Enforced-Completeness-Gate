@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Completeness gate for small coding agents
 
 Code for the registered report *A Harness-Enforced Completeness Gate for
@@ -50,3 +51,6 @@ release on Zenodo.
 ## Licence
 
 Apache License 2.0; see `LICENSE`.
+=======
+Research Paper
+>>>>>>> origin/main
