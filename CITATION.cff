@@ -4,6 +4,7 @@ type: software
 title: "Completeness gate for small coding agents: checker, harness hook and analysis code"
 version: 1.0.0
 license: Apache-2.0
+repository-code: "https://github.com/HarshRajSahu007/A-Harness-Enforced-Completeness-Gate"
 authors:
   - family-names: Sahu
     given-names: Harsh Raj
