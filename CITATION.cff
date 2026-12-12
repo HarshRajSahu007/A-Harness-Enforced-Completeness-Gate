@@ -9,6 +9,7 @@ authors:
   - family-names: Sahu
     given-names: Harsh Raj
     affiliation: University of Birmingham
+    orcid: "https://orcid.org/0009-0000-3142-1498"
 abstract: >-
   A model-free completeness checker, a submit-time gate for the Gemma 4
   Developer Agent Competition harness, and the run-matrix, analysis and
