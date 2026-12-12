@@ -3,6 +3,15 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "Completeness gate for small coding agents: checker, harness hook and analysis code"
 version: 1.0.0
+doi: 10.5281/zenodo.25134335
+date-released: 2026-12-12
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25134335
+    description: "Version 1.0.0, the release registered in the Stage 1 report"
+  - type: doi
+    value: 10.5281/zenodo.25134334
+    description: "All versions"
 license: Apache-2.0
 repository-code: "https://github.com/HarshRajSahu007/A-Harness-Enforced-Completeness-Gate"
 authors:

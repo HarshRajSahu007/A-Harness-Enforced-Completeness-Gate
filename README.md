@@ -53,8 +53,10 @@ Edit, Not the Search*: `sound-swe-tasks-small-agents` and
 
 ## Citing
 
-Use the "Cite this repository" button on GitHub, or the DOI of the archived
-release on Zenodo.
+The registered version, v1.0.0, is archived on Zenodo:
+[doi:10.5281/zenodo.25134335](https://doi.org/10.5281/zenodo.25134335).
+The "all versions" DOI is [10.5281/zenodo.25134334](https://doi.org/10.5281/zenodo.25134334).
+GitHub's "Cite this repository" button gives the same reference.
 
 ## Licence
 
