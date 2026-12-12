@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "completeness-gate"
+version = "0.1.0"
+description = "Submit-time completeness gate for multi-site fixes in small coding agents"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+completeness-check = "completeness_gate.checker:main"
+completeness-validate = "completeness_gate.validate:main"
+
+[tool.setuptools]
+packages = ["completeness_gate"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

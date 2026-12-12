@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Completeness gate for small coding agents: checker, harness hook and analysis code"
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: Sahu
+    given-names: Harsh Raj
+    affiliation: University of Birmingham
+abstract: >-
+  A model-free completeness checker, a submit-time gate for the Gemma 4
+  Developer Agent Competition harness, and the run-matrix, analysis and
+  design-analysis code for the registered report "A Harness-Enforced
+  Completeness Gate for Multi-Site Fixes in Small Coding Agents".
+keywords:
+  - coding agents
+  - automated program repair
+  - multi-site fixes
+  - small language models
+  - registered report

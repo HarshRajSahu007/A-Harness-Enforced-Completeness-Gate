@@ -1,0 +1,19 @@
+{
+  "data_dir": "/data/sound-swe-tasks-small-agents",
+  "snapshots_dir": "/data/sound-swe-tasks-snapshots",
+  "sets_dir": "/work/sets",
+  "checker_path": "/work/embedded-project",
+  "submissions": {"e4b": "/work/submissions/e4b", "12b": "/work/submissions/12b"},
+  "results_root": "/work/results",
+  "gate_cache": "/work/gate_cache",
+  "tau": 0.03223781348929813,
+  "harness": {
+    "sandbox": "docker",
+    "concurrency": 4,
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "timeout_seconds": 240,
+    "models_yaml": "/work/models.yaml",
+    "extra_args": []
+  }
+}
